@@ -54,6 +54,13 @@ Candidate dashboard displaying applications, resume information, and available j
 
 <img width="1917" height="937" alt="Screenshot 2026-09-28 091809" src="https://github.com/user-attachments/assets/72121f87-cc54-4fb3-b716-95e9a16ea21b" />
 
+
+### 4. Job Recommendations
+
+Job Recommendations allow users to apply for the job that are matching their skillset and resume.
+<img width="1155" height="842" alt="image" src="https://github.com/user-attachments/assets/b1bd1ad1-b93f-4146-b3d0-62915413b38a" />
+
+
 ### 4. Job Listings
 
 Job search and filtering interface for browsing available opportunities.
