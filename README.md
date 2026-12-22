@@ -173,9 +173,6 @@ The profile section allows HR users to view and manage their account information
 - Profile information
 - Logout option
 
-## Technology Stack
-![Uploading Screenshot 2026-09-28 092010.png…]()
-
 
 
 ## Technology Stack
