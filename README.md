@@ -61,21 +61,21 @@ Job Recommendations allow users to apply for the job that are matching their ski
 <img width="1155" height="842" alt="image" src="https://github.com/user-attachments/assets/b1bd1ad1-b93f-4146-b3d0-62915413b38a" />
 
 
-### 4. Job Listings
+### 5. Job Listings
 
 Job search and filtering interface for browsing available opportunities.
 
 <img width="1897" height="943" alt="Screenshot 2026-09-28 091903" src="https://github.com/user-attachments/assets/98bfe023-3795-4c31-b8f7-e93c45b26062" />
 
 
-### 5. My Applications
+### 6. My Applications
 
 Candidate application tracking page showing application status and match score.
 
 <img width="1917" height="563" alt="Screenshot 2026-09-28 091913" src="https://github.com/user-attachments/assets/f374f90c-90f5-45a4-8026-d5031bd138d9" />
 
 
-### 6. Candidate Profile
+### 7. Candidate Profile
 
 Candidate profile page displaying personal information and account details.
 
